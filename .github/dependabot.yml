@@ -5,13 +5,3 @@ updates:
       schedule:
           interval: "daily"
           time: "12:00"
-    - package-ecosystem: "npm"
-      directory: "/docker/nodejs"
-      schedule:
-          interval: "daily"
-          time: "12:00"
-      groups:
-          tailwind:
-              patterns:
-                  - "tailwindcss"
-                  - "@tailwindcss/**"
